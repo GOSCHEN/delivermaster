@@ -1,0 +1,24 @@
+
+> enatega-multivendor-backend@1.0.0 start
+> node src/index.js
+
+❌ MongoDB connection error: The `uri` parameter to `openUri()` must be a string, got "undefined". Make sure the first parameter to `mongoose.connect()` or `mongoose.createConnection()` is a string.
+⚠️  Server will start without database connection
+
+🚀 Server ready at http://0.0.0.0:12000/graphql
+📡 Subscriptions ready at ws://0.0.0.0:12000/graphql
+🏥 Health check at http://0.0.0.0:12000/health
+    
+GraphQL Error: {
+  message: 'Operation `configurations.findOne()` buffering timed out after 10000ms',
+  path: [ 'configuration' ],
+  extensions: {
+    code: 'INTERNAL_SERVER_ERROR',
+    stacktrace: [
+      'MongooseError: Operation `configurations.findOne()` buffering timed out after 10000ms',
+      '    at Timeout.<anonymous> (/workspace/project/delivermaster/enatega-multivendor-backend/node_modules/mongoose/lib/drivers/node-mongodb-native/collection.js:187:23)',
+      '    at listOnTimeout (node:internal/timers:588:17)',
+      '    at process.processTimers (node:internal/timers:523:7)'
+    ]
+  }
+}

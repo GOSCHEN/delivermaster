@@ -1,0 +1,48 @@
+{
+  "name": "enatega-multivendor-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Enatega Multi-Vendor Delivery Management System",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest",
+    "seed": "node src/seed.js"
+  },
+  "keywords": [
+    "enatega",
+    "delivery",
+    "multivendor",
+    "graphql",
+    "nodejs"
+  ],
+  "author": "Enatega",
+  "license": "MIT",
+  "dependencies": {
+    "@apollo/server": "^4.10.0",
+    "@graphql-tools/merge": "^9.0.1",
+    "@graphql-tools/schema": "^10.0.2",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "graphql": "^16.8.1",
+    "graphql-scalars": "^1.22.4",
+    "graphql-subscriptions": "^2.0.0",
+    "graphql-tag": "^2.12.6",
+    "graphql-type-json": "^0.3.2",
+    "graphql-ws": "^5.14.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.0.3",
+    "nodemailer": "^6.9.7",
+    "twilio": "^4.20.0",
+    "ws": "^8.16.0",
+    "firebase-admin": "^12.0.0",
+    "stripe": "^14.10.0",
+    "cloudinary": "^1.41.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "jest": "^29.7.0"
+  }
+}
